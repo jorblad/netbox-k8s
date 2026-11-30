@@ -15,7 +15,7 @@ spec:
   source:
     chart: netbox
     repoURL: https://charts.netbox.oss.netboxlabs.com/
-    targetRevision: 8.4.2
+    targetRevision: 8.4.3
     helm:
       values: |-
         image:
